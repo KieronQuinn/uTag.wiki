@@ -5,6 +5,7 @@ Calls to the Find API are direct and don't use a proxy system like SmartThings.
 Get the E2E pin for the current user
 ### Request
 `GET https://api.samsungfind.com/users/{id}/key`
+
 Where ID is the user's ID, which is provided during the authentication process.
 ### Headers
 
