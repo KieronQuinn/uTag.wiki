@@ -13,4 +13,5 @@ uTag has an option to use Passive Mode, which disables most Tag functionality bu
 |Custom Lost Mode URL|Use regular lost mode (tempoarily disable passive mode to reset Lost Mode URL)|
 
 ## Prevent Overmature Offline
+
 In the advanced settings of uTag, there is an option to prevent overmature offline. When enabled, uTag will periodically connect to your Tag when it is in range, before immediately disconnecting again. **This prevents it appearing on Unknown Tag Scans for other people**, but may reduce the number of location updates from other Samsung devices (since it may show as connected) and use more battery. 
