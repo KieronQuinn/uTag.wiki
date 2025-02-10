@@ -28,8 +28,9 @@ Service data on the control service (`0000FD5A-0000-1000-8000-00805F9B34FB`) con
 |6|Two|Tag is connected to two devices (no distinction for owner)|
 
 #### Battery Level
+
 |Value|Name|
-|----|----|----|
+|----|----|
 |0|Low|
 |1|Very Low|
 |2|Medium|
