@@ -89,7 +89,7 @@ The relevant URL will from this point be referred to as the "base URL".
 You can generate a nonce by making an unauthenticated call:
 
 ### Request
-`GET https://<base URL>/nonce"`
+`GET https://<base URL>/nonce`
 ### Query Parameters
 None
 ### Response
