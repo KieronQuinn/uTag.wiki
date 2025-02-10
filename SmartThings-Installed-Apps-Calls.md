@@ -343,7 +343,9 @@ Retreive a Tag's location history. History is stored for ~ 7 days.
 ### Method
 
 `GET`
+
 ### URI
+
 `/trackerapi`
 
 ### Extra URI
