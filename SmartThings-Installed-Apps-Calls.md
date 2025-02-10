@@ -29,6 +29,7 @@ All requests to the SmartThings API go via the "installed apps" proxy, which is 
 | `installedAppId` | String | Installed App ID |
 | `ui`             | UI     | UI object        |
 | `owner`          | Owner  | Owner object     |
+
 The UI object has:
 
 | Key        | Type   | Value     |
