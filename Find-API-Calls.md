@@ -38,7 +38,9 @@ Set or update the E2E PIN for the current user. This applies across all Tags.
 
 ### Request
 `PUT https://api.samsungfind.com/users/{id}/key`
+
 Where ID is the user's ID, which is provided during the authentication process.
+
 ### Headers
 
 | Key                      | Type   | Value                                               |
