@@ -134,7 +134,7 @@ Store this key pair, on Android it should be stored in the Android keystore.
 Now we are ready to get an access token. Make a call to the same server as before:
 
 ### Request
-`POST https://<base URL>/accesstoken"`
+`POST https://<base URL>/accesstoken`
 ### Headers
 | Key | Type | Value |
 | ---- | ---- | ---- |
