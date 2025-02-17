@@ -29,10 +29,14 @@ Gets info about a device for a user
 #### BleD2D
 | Key | Type | Value |
 | ---- | ---- | ---- |
+| `encryptionKey` | String | Base64 encoded encryption key |
 | `metadata` | Metadata | BLE related metadata |
 #### Metadata
 | Key | Type | Value |
 | ---- | ---- | ---- |
+| `privacyIdPoolSize` | Integer | Size of pool of generated [Privacy IDs](https://github.com/KieronQuinn/uTag/wiki/BLE-Privacy-ID) |
+| `privacyIdSeed` | String | Base64 encoded seed used to generate Privacy IDs |
+| `privacyIdInitialVector` | String | Base64 encoded IV used to generate Privacy IDs |
 | `battery` | Battery | Battery information |
 | `shareable` | Shareable | Whether the Tag is shared and which members have access |
 | `searchingStatus` | String | The current searching state of the Tag, either `searching` or `stop` |
