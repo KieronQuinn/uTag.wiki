@@ -12,6 +12,8 @@ The reasoning here appears to be that a Tag that's in the Overmature Offline sta
 
 Tags randomly pick a privacy ID from a "pool" of IDs, which are based on a hash of an encryption key generated during provisioning. The [Device Info](https://github.com/KieronQuinn/uTag/wiki/SmartThings-Device-Info-Calls#device-info) response contains all the information needed to re-generate this pool, as happens when SmartThings is signed into on a new device.
 
+Once you have the pool of privacy IDs for a Tag, you can check if the pool contains the current privacy ID of a Tag to see if it's the same Tag as was used to generate the pool.
+
 ## Re-generating a Privacy ID pool
 
 In order to re-generate a Privacy ID pool, you will need four fields from the [Device Info](https://github.com/KieronQuinn/uTag/wiki/SmartThings-Device-Info-Calls#device-info) call:
