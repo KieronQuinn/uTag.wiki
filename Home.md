@@ -10,6 +10,7 @@ Welcome to the uTag Wiki. This space contains usage information for uTag, as wel
 ### Bluetooth
 - [BLE Characteristics](https://github.com/KieronQuinn/uTag/wiki/BLE-Characteristics)
 - [BLE Commands](https://github.com/KieronQuinn/uTag/wiki/BLE-Commands)
+- [BLE Privacy ID](https://github.com/KieronQuinn/uTag/wiki/BLE-Privacy-ID)
 - [BLE Service Data](https://github.com/KieronQuinn/uTag/wiki/BLE-Service-Data)
 
 ### APIs
