@@ -2,7 +2,8 @@ The SmartThings API has two authentication methods:
 
 - Web-based auth, which provides a token which can be refreshed (this is used by SmartThings on non-Samsung devices)
 - App-based auth, which requires a "user auth token", basically a master token for the Samsung Account which allows authenticating to various scopes (if you've used unofficial Google APIs, this is the equivalent of the AAS token). This is used on Samsung devices.
-  Samsung Find's API has two authentication methods:
+
+Samsung Find's API has two authentication methods:
 - Web-based auth, which provides a token which cannot be refreshed and expires after 24 hours. After this time the user must log back in again (not useful for our purposes).
 - App-based auth, same as above.
 
