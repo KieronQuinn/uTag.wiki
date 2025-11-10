@@ -167,7 +167,8 @@ The process for getting a token for the Find API and SmartThings API is the same
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------ | ---------------- |
 | Find                                                                                                                           | `27zmg0v1oo` | `offline.access` |
 | SmartThings                                                                                                                    | `6iado3s6jc` | `iot.client`     |
-| You will also need the user auth token from above, and the auth server URL. Once again, getting a token is a two-step process. |              |                  |
+
+You will also need the user auth token from above, and the auth server URL. Once again, getting a token is a two-step process.
 
 ### Authorisation
 
